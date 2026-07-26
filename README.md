@@ -17,11 +17,9 @@
     <a href='https://scholar.google.com/citations?user=5XsDL6kAAAAJ&hl=zh-CN' target='_blank'>Bo Han</a>&emsp;
     <a href='' target='_blank'>Teng Zhang</a>&emsp;
     <a href='' target='_blank'>Zeyu Ling</a>&emsp;
-    <a href='https://scholar.google.com/citations?user=e6_J-lEAAAAJ&hl=en' target='_blank'>Xiang Yin</a>&emsp;
     <a href='https://feilinh.cn/' target='_blank'>Feilin Han</a>&emsp;
     <br>
-    Zhejiang University;    Bytedance AI Lab;
-    Beijing Film Academy
+    Zhejiang University;    Tongji University
     <br>
   </p>
 </p>
@@ -61,7 +59,7 @@ If you find this repository useful for your work, please consider citing it as f
 ```bibtex
 @article{han2023enchantdance,
   title={EnchantDance: Unveiling the Potential of Music-Driven Dance Movement},
-  author={Han, Bo and Zhang, Teng and Ling, Zeyu and Yin, Xiang and Han, Feilin},
+  author={Han, Bo and Zhang, Teng and Ling, Zeyu and Han, Feilin},
   journal={arXiv preprint arXiv:2312.15946},
   year={2023}
 }
