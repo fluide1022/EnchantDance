@@ -1,0 +1,28 @@
+NAME: 'EnchantDance'
+TIME: ''
+ACCELERATOR: 'gpu'
+DEVICE: [0]
+NUMS: 1
+
+DATASET:
+  NAME: 'CHOREOSPECTRUM3D'
+  NFEATS: 216
+
+model:
+  model_type: 'denoiser'
+  condition: 'music'
+  latent_dim: 256
+  guidance_scale: 7.5
+  guidance_uncondp: 0.1
+
+TEST:
+  MEAN: 0.0
+  FACT: 1.0
+
+DEMO:
+  RENDER: false
+  FRAME_RATE: 12.5
+  EXAMPLE: ''
+  TASK: 'music_dance'
+  REPLICATION: 1
+  OUTALL: false
